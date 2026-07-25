@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Sajidul Islam | Software Engineering & Computer Vision Specialist</title>
+  <meta name="description" content="Award-winning portfolio of Md. Sajidul Islam, Software Engineering student at Daffodil International University specializing in Web Development, C/C++, Computer Vision, YOLO, OpenCV & Deep Learning." />
+  <meta name="keywords" content="Md. Sajidul Islam, Software Engineering, Daffodil International University, Web Developer, Computer Vision, Deep Learning, C++, Python, Portfolio" />
+  <meta name="author" content="Md. Sajidul Islam" />
+
+  <!-- OpenGraph Meta Tags -->
+  <meta property="og:title" content="Md. Sajidul Islam | Software Engineering Portfolio" />
+  <meta property="og:description" content="Award-winning luxury portfolio featuring 3D glassmorphism, computer vision showcases, interactive timeline & software engineering solutions." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/animation.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Md. Sajidul Islam",
+    "jobTitle": "Software Engineering Student & Developer",
+    "worksFor": {
+      "@type": "EducationalOrganization",
+      "name": "Daffodil International University"
+    },
+    "email": "sajidvaiya909@gmail.com",
+    "alumniOf": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "Milestone College"
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "I.E.S School and College"
+      }
+    ],
+    "knowsAbout": ["Software Engineering", "Web Development", "Computer Vision", "Deep Learning", "Python", "C++", "Algorithms"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Cinematic Loading Screen -->
+  <div id="loader-screen" class="loader-screen">
+    <div class="loader-logo-wrapper">
+      <div class="loader-logo-ring"></div>
+      <div class="loader-logo-badge">S</div>
+    </div>
+    <div class="loader-name">Md. Sajidul Islam</div>
+    <div class="loader-progress-track">
+      <div id="loader-progress" class="loader-progress-bar"></div>
+    </div>
+    <div id="loader-percentage" class="loader-percentage">0%</div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-container">
+    <div id="scroll-progress" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Interactive Background Canvas & Aurora Blobs -->
+  <canvas id="particle-canvas"></canvas>
+  <div class="aurora-bg">
+    <div class="aurora-blob aurora-1"></div>
+    <div class="aurora-blob aurora-2"></div>
+    <div class="aurora-blob aurora-3"></div>
+  </div>
+
+  <!-- Transparent Glass Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo">
+        <span style="font-weight: 700; font-size: 1.25rem; color: var(--text-main); letter-spacing: 0.5px;">Md. Sajidul Islam</span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#software" class="nav-link">Software</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#blog" class="nav-link">Blog</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" title="Toggle Theme" aria-label="Toggle Theme">
+          <i data-lucide="sun"></i>
+        </button>
+        <button id="audio-toggle" class="icon-btn" title="Toggle UI Sound SFX" aria-label="Toggle UI Sound SFX">
+          <i data-lucide="volume-x"></i>
+        </button>
+        <button id="mobile-toggle" class="icon-btn mobile-toggle" title="Menu" aria-label="Open Menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content reveal-left">
+        <div class="hero-greeting">
+          <span class="status-dot"></span>
+          <span>Software Engineering Student @ Daffodil International University</span>
+        </div>
+
+        <h1 class="hero-name">
+          Md. Sajidul <span class="hero-name-gradient">Islam</span>
+        </h1>
+
+        <div class="hero-typing-wrapper">
+          <span>I am a&nbsp;</span>
+          <span id="typed-text" class="typed-text">Creative Problem Solver</span>
+        </div>
+
+        <p class="hero-subtext" style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 2rem;">
+          Software engineering student passionate about web development, creative design, and building smart AI-driven software solutions.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3 class="counter-value" data-target="18" data-suffix="+">18+</h3>
+            <p>Projects Built</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="counter-value" data-target="1150" data-suffix="+">1150+</h3>
+            <p>Coding Hours</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="counter-value" data-target="15" data-suffix="+">15+</h3>
+            <p>Technologies</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-avatar-container reveal-right" style="text-align: center;">
+        <div style="display: inline-block; text-align: center; max-width: 320px; width: 100%;">
+          <img 
+            src="https://lh3.googleusercontent.com/d/1ro0jarlR8He8eNo2RcsCrjgfHGatsaMu" 
+            onerror="if(!this.dataset.failed){this.dataset.failed='1';this.src='/src/assets/images/sajidul_suit_avatar_1784920824164.jpg';}"
+            alt="Md. Sajidul Islam" 
+            style="width: 100%; height: auto; border-radius: 12px; display: block; margin: 0 auto; box-shadow: 0 10px 30px rgba(0,0,0,0.2);" 
+          />
+          <h3 style="margin-top: 0.85rem; font-size: 1.25rem; font-weight: 700; color: var(--text-main); text-align: center; letter-spacing: 0.5px;">
+            Md. Sajidul Islam
+          </h3>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <i data-lucide="user"></i>
+          <span>About Me</span>
+        </div>
+        <h2 class="section-title">Architecting Efficient Software & Intelligent AI</h2>
+        <p class="section-subtitle">A glimpse into my academic background, technical drive, and core engineering philosophy.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass-card reveal-left" style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2.5rem 1.5rem;">
+          <div style="max-width: 280px; width: 100%; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.25); border: 2px solid var(--border-color);">
+            <img 
+              src="https://lh3.googleusercontent.com/d/1ro0jarlR8He8eNo2RcsCrjgfHGatsaMu" 
+              onerror="if(!this.dataset.failed){this.dataset.failed='1';this.src='/src/assets/images/sajidul_suit_avatar_1784920824164.jpg';}"
+              alt="Md. Sajidul Islam" 
+              style="width: 100%; height: auto; display: block; object-fit: cover;" 
+            />
+          </div>
+          <h3 style="margin-top: 1.25rem; font-size: 1.35rem; font-weight: 700; color: var(--text-main); letter-spacing: 0.5px;">
+            Md. Sajidul Islam
+          </h3>
+          <p style="color: var(--primary); font-size: 0.95rem; font-weight: 600; margin-top: 0.25rem;">
+            Software Engineering Student & Developer
+          </p>
+        </div>
+
+        <div class="glass-card reveal-right" style="display: flex; flex-direction: column; justify-content: center; padding: 2.5rem 2rem;">
+          <h3 style="font-size: 1.5rem; margin-bottom: 1.25rem; color: var(--primary); display: flex; align-items: center; gap: 0.5rem;">
+            <i data-lucide="user-check"></i> Personal Profile
+          </h3>
+          <p style="color: var(--text-muted); margin-bottom: 1.25rem; line-height: 1.85; font-size: 1rem;">
+            I am currently studying <strong style="color: var(--text-main);">Software Engineering</strong> at <strong style="color: var(--primary);">Daffodil International University</strong>. My core interests lie in web development, creative graphic design, and intelligent AI software applications.
+          </p>
+          <p style="color: var(--text-muted); margin-bottom: 1.25rem; line-height: 1.85; font-size: 1rem;">
+            I have a strong passion for technology and problem-solving, constantly exploring new software paradigms and modern design tools. In the future, I plan to work in the global tech industry as a skilled software engineer and build innovative digital solutions.
+          </p>
+          <p style="color: var(--text-muted); line-height: 1.85; font-size: 1rem;">
+            To achieve my vision, I aim to pursue higher studies abroad to refine my engineering expertise, with a dedication to continuous learning and technical excellence.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Skills & Tools</h2>
+        <p class="section-subtitle">A realistic overview of my programming foundation, problem-solving abilities, and creative software tools.</p>
+
+        <div class="skills-tabs" style="margin-top: 2rem;">
+          <button class="tab-btn active" data-category="all">All Skills</button>
+          <button class="tab-btn" data-category="prog">Programming & Logic</button>
+          <button class="tab-btn" data-category="web">Web Development</button>
+          <button class="tab-btn" data-category="creative">Creative & Design Tools</button>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Programming & Logic -->
+        <div class="glass-card skill-card reveal" data-category="prog">
+          <div class="skill-icon-wrapper"><i data-lucide="terminal"></i></div>
+          <div class="skill-details">
+            <div class="skill-title">C Programming</div>
+            <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal" data-category="prog">
+          <div class="skill-icon-wrapper"><i data-lucide="lightbulb"></i></div>
+          <div class="skill-details">
+            <div class="skill-title">Coding & Problem Solving</div>
+            <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+          </div>
+        </div>
+
+        <!-- Web Development -->
+        <div class="glass-card skill-card reveal" data-category="web">
+          <div class="skill-icon-wrapper"><i data-lucide="layout"></i></div>
+          <div class="skill-details">
+            <div class="skill-title">CSS3 Styling</div>
+            <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal" data-category="web">
+          <div class="skill-icon-wrapper"><i data-lucide="file-code"></i></div>
+          <div class="skill-details">
+            <div class="skill-title">JavaScript</div>
+            <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 80%;"></div></div>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal" data-category="web">
+          <div class="skill-icon-wrapper"><i data-lucide="monitor"></i></div>
+          <div class="skill-details">
+            <div class="skill-title">Responsive Web Design</div>
+            <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 84%;"></div></div>
+          </div>
+        </div>
+
+        <!-- Creative & Design Tools -->
+        <div class="glass-card skill-card reveal" data-category="creative">
+          <div class="skill-icon-wrapper"><i data-lucide="image"></i></div>
+          <div class="skill-details">
+            <div class="skill-title">Adobe Photoshop</div>
+            <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal" data-category="creative">
+          <div class="skill-icon-wrapper"><i data-lucide="pen-tool"></i></div>
+          <div class="skill-details">
+            <div class="skill-title">Adobe Illustrator</div>
+            <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 82%;"></div></div>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal" data-category="creative">
+          <div class="skill-icon-wrapper"><i data-lucide="video"></i></div>
+          <div class="skill-details">
+            <div class="skill-title">Adobe After Effects</div>
+            <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 78%;"></div></div>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal" data-category="creative">
+          <div class="skill-icon-wrapper"><i data-lucide="presentation"></i></div>
+          <div class="skill-details">
+            <div class="skill-title">Microsoft PowerPoint</div>
+            <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Software & Tools Section -->
+  <section id="software" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <i data-lucide="wrench"></i>
+          <span>Tools & Software</span>
+        </div>
+        <h2 class="section-title">Development Environment</h2>
+        <p class="section-subtitle">Industry-standard tools, IDEs, frameworks, and graphics software in my daily toolkit.</p>
+      </div>
+
+      <div class="software-grid">
+        <div class="software-item reveal">
+          <div class="software-icon"><i data-lucide="code"></i></div>
+          <div style="font-weight: 600; font-size: 0.95rem;">VS Code</div>
+        </div>
+
+        <div class="software-item reveal">
+          <div class="software-icon"><i data-lucide="git-branch"></i></div>
+          <div style="font-weight: 600; font-size: 0.95rem;">Git & GitHub</div>
+        </div>
+
+        <div class="software-item reveal">
+          <div class="software-icon"><i data-lucide="figma"></i></div>
+          <div style="font-weight: 600; font-size: 0.95rem;">Figma</div>
+        </div>
+
+        <div class="software-item reveal">
+          <div class="software-icon"><i data-lucide="image"></i></div>
+          <div style="font-weight: 600; font-size: 0.95rem;">Photoshop</div>
+        </div>
+
+        <div class="software-item reveal">
+          <div class="software-icon"><i data-lucide="palette"></i></div>
+          <div style="font-weight: 600; font-size: 0.95rem;">Canva</div>
+        </div>
+
+        <div class="software-item reveal">
+          <div class="software-icon"><i data-lucide="file-text"></i></div>
+          <div style="font-weight: 600; font-size: 0.95rem;">MS Office</div>
+        </div>
+
+        <div class="software-item reveal">
+          <div class="software-icon"><i data-lucide="eye"></i></div>
+          <div style="font-weight: 600; font-size: 0.95rem;">OpenCV</div>
+        </div>
+
+        <div class="software-item reveal">
+          <div class="software-icon"><i data-lucide="pen-tool"></i></div>
+          <div style="font-weight: 600; font-size: 0.95rem;">Illustrator</div>
+        </div>
+
+        <div class="software-item reveal">
+          <div class="software-icon"><i data-lucide="monitor"></i></div>
+          <div style="font-weight: 600; font-size: 0.95rem;">Visual Studio</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <i data-lucide="folder-git-2"></i>
+          <span>Portfolio Showcase</span>
+        </div>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">A collection of real-world software projects spanning artificial intelligence, academic platforms, and digital solutions.</p>
+
+        <div class="project-tabs skills-tabs" style="margin-top: 2rem;">
+          <button class="tab-btn active" data-category="all">All Projects</button>
+          <button class="tab-btn" data-category="ai">AI Solutions</button>
+          <button class="tab-btn" data-category="web">Academic Software</button>
+          <button class="tab-btn" data-category="digital">Digital Platforms</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: AI Project -->
+        <div class="glass-card project-card reveal" data-category="ai">
+          <div class="project-img-wrapper">
+            <img src="/src/assets/images/project_visionguard_1784918922087.jpg" alt="AI Smart Assistant" class="project-img" />
+            <div class="project-overlay">
+              <a href="#" onclick="event.preventDefault(); window.openModal('<h3>AI Smart Vision & Assistant</h3><p>An intelligent AI ecosystem combining computer vision object detection, automated image classification, and smart decision models built with Python and OpenCV.</p>')" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+                <i data-lucide="eye"></i> Details
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">AI & Machine Learning</span>
+              <span class="tag">Python</span>
+              <span class="tag">OpenCV</span>
+            </div>
+            <h3 class="project-title">AI Smart Vision & Assistant System</h3>
+            <p class="project-desc">Real-time intelligent AI computer vision system performing object detection, visual analysis, and automated neural processing.</p>
+            <div style="display: flex; gap: 0.75rem;">
+              <a href="https://github.com/sajidulpc" target="_blank" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+                <i data-lucide="github"></i> Code
+              </a>
+              <a href="#contact" class="btn btn-primary" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+                <i data-lucide="external-link"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: DIU Smart Academy -->
+        <div class="glass-card project-card reveal" data-category="web">
+          <div class="project-img-wrapper">
+            <img src="/src/assets/images/project_eduportal_1784918935737.jpg" alt="DIU Smart Academy" class="project-img" />
+            <div class="project-overlay">
+              <a href="#" onclick="event.preventDefault(); window.openModal('<h3>DIU Smart Academy EduPortal</h3><p>Comprehensive academic management platform designed for DIU Software Engineering students featuring course tracking, GPA tools, and student resource hubs.</p>')" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+                <i data-lucide="eye"></i> Details
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">DIU Software Eng</span>
+              <span class="tag">Full-Stack Web</span>
+              <span class="tag">UI/UX</span>
+            </div>
+            <h3 class="project-title">DIU Smart Academy EduPortal</h3>
+            <p class="project-desc">Integrated academic web portal providing semester course management, automated GPA calculation, project submissions, and student schedule tools.</p>
+            <div style="display: flex; gap: 0.75rem;">
+              <a href="https://github.com/sajidulpc" target="_blank" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+                <i data-lucide="github"></i> Code
+              </a>
+              <a href="#contact" class="btn btn-primary" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+                <i data-lucide="external-link"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Digital Platform -->
+        <div class="glass-card project-card reveal" data-category="digital">
+          <div class="project-img-wrapper">
+            <img src="/src/assets/images/project_algovis_1784918945871.jpg" alt="Digital Brand & Marketing Hub" class="project-img" />
+            <div class="project-overlay">
+              <a href="#" onclick="event.preventDefault(); window.openModal('<h3>Digital Marketing & Brand Hub</h3><p>An integrated digital branding showcase platform featuring custom graphic design portfolio assets, social media ad analytics, and digital strategy tools.</p>')" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+                <i data-lucide="eye"></i> Details
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">Digital Marketing</span>
+              <span class="tag">Graphics Design</span>
+              <span class="tag">Digital Hub</span>
+            </div>
+            <h3 class="project-title">Digital Marketing & Creative Brand Platform</h3>
+            <p class="project-desc">All-in-one digital media hub featuring creative Photoshop & Illustrator graphic assets, social campaign management, and brand strategy showcases.</p>
+            <div style="display: flex; gap: 0.75rem;">
+              <a href="https://github.com/sajidulpc" target="_blank" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+                <i data-lucide="github"></i> Code
+              </a>
+              <a href="#contact" class="btn btn-primary" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+                <i data-lucide="external-link"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Timeline Section -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <i data-lucide="graduation-cap"></i>
+          <span>Academic Milestones</span>
+        </div>
+        <h2 class="section-title">Education Journey</h2>
+        <p class="section-subtitle">Chronological timeline of my academic background and degree progress.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item left reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="glass-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="timeline-date">2017</span>
+              <span class="tag" style="background: rgba(0, 229, 255, 0.15); color: var(--primary); border: 1px solid var(--primary); font-weight: 700;">Golden GPA 5.00</span>
+            </div>
+            <h3 style="font-size: 1.2rem; color: var(--primary); margin-bottom: 0.2rem;">Primary School Certificate (PSC)</h3>
+            <div style="font-size: 0.9rem; color: var(--accent); font-weight: 600; margin-bottom: 0.5rem;">I.E.S School and College</div>
+            <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">Successfully completed primary school education from I.E.S School and College, securing top honors with Golden GPA 5.00.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="glass-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="timeline-date">2020</span>
+              <span class="tag" style="background: rgba(0, 229, 255, 0.15); color: var(--primary); border: 1px solid var(--primary); font-weight: 700;">GPA 5.00</span>
+            </div>
+            <h3 style="font-size: 1.2rem; color: var(--primary); margin-bottom: 0.2rem;">Junior School Certificate (JSC)</h3>
+            <div style="font-size: 0.9rem; color: var(--accent); font-weight: 600; margin-bottom: 0.5rem;">I.E.S School and College</div>
+            <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">Completed junior secondary level at I.E.S School and College achieving GPA 5.00 with a strong foundation in Science and Mathematics.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="glass-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="timeline-date">2023</span>
+              <span class="tag" style="background: rgba(0, 229, 255, 0.15); color: var(--primary); border: 1px solid var(--primary); font-weight: 700;">GPA 4.90</span>
+            </div>
+            <h3 style="font-size: 1.2rem; color: var(--primary); margin-bottom: 0.2rem;">Secondary School Certificate (SSC)</h3>
+            <div style="font-size: 0.9rem; color: var(--accent); font-weight: 600; margin-bottom: 0.5rem;">I.E.S School and College</div>
+            <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">Passed SSC in Science group from I.E.S School and College with GPA 4.90, focusing on Physics, Chemistry, and Computer Studies.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="glass-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="timeline-date">2025</span>
+              <span class="tag" style="background: rgba(0, 229, 255, 0.15); color: var(--primary); border: 1px solid var(--primary); font-weight: 700;">GPA 5.00</span>
+            </div>
+            <h3 style="font-size: 1.2rem; color: var(--primary); margin-bottom: 0.2rem;">Higher Secondary Certificate (HSC)</h3>
+            <div style="font-size: 0.9rem; color: var(--accent); font-weight: 600; margin-bottom: 0.5rem;">Milestone College</div>
+            <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">Completed HSC in Science stream at Milestone College with GPA 5.00, mastering ICT, Physics, Chemistry, and Higher Mathematics.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left reveal-left">
+          <div class="timeline-dot" style="border-color: var(--accent); box-shadow: 0 0 15px var(--accent);"></div>
+          <div class="glass-card" style="border-color: var(--primary);">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; flex-wrap: wrap; gap: 0.5rem;">
+              <span class="timeline-date" style="background: var(--primary); color: #000; font-weight: 700;">2026 (Current Degree)</span>
+              <span class="tag" style="background: rgba(0, 229, 255, 0.2); color: var(--primary); border: 1px solid var(--primary); font-weight: 700;">Enrolled</span>
+            </div>
+            <h3 style="font-size: 1.25rem; color: var(--accent); margin-bottom: 0.2rem;">B.Sc. in Software Engineering</h3>
+            <p style="color: var(--text-main); font-weight: 600; font-size: 0.95rem; margin-bottom: 0.5rem;">Daffodil International University (DIU)</p>
+            <p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">Currently pursuing Bachelor's in Software Engineering, building advanced software systems, Computer Vision AI applications, and algorithmic solutions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Roadmap Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <i data-lucide="briefcase"></i>
+          <span>Professional Growth</span>
+        </div>
+        <h2 class="section-title">Experience & Future Roadmap</h2>
+        <p class="section-subtitle">Practical foundation in Web Development, Coding, and Creative Design tools, guided by a roadmap to build smart software with AI.</p>
+      </div>
+
+      <div class="roadmap-grid">
+        <div class="glass-card reveal">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+            <div class="contact-icon"><i data-lucide="code-2"></i></div>
+            <div>
+              <h3 style="font-size: 1.15rem;">Web Development & Coding</h3>
+              <span class="tag">Core Expertise</span>
+            </div>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Strong foundation in web development (HTML, CSS, JavaScript) and programming logic (C, Python), developing functional and responsive web systems.</p>
+        </div>
+
+        <div class="glass-card reveal">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+            <div class="contact-icon"><i data-lucide="palette"></i></div>
+            <div>
+              <h3 style="font-size: 1.15rem;">Creative & Design Tools</h3>
+              <span class="tag">Proficient</span>
+            </div>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Skilled in Adobe Photoshop, Adobe Illustrator, and Microsoft PowerPoint for creating impactful visual designs, branding graphics, and structured presentations.</p>
+        </div>
+
+        <div class="glass-card reveal">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+            <div class="contact-icon"><i data-lucide="bot"></i></div>
+            <div>
+              <h3 style="font-size: 1.15rem;">AI-Driven Software Roadmap</h3>
+              <span class="tag">Future Goal</span>
+            </div>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Focusing on leveraging AI models, smart automation, and intelligent tools to build modern, high-efficiency software solutions and web applications.</p>
+        </div>
+
+        <div class="glass-card reveal">
+          <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+            <div class="contact-icon"><i data-lucide="sparkles"></i></div>
+            <div>
+              <h3 style="font-size: 1.15rem;">Digital & Software Integration</h3>
+              <span class="tag">Active Journey</span>
+            </div>
+          </div>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Combining creative graphic designing skills with web programming to build clean digital platforms and user-centric software projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <i data-lucide="layers"></i>
+          <span>What I Offer</span>
+        </div>
+        <h2 class="section-title">Professional Services</h2>
+        <p class="section-subtitle">High-impact engineering solutions tailored for startups, academic projects, and web platforms.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="globe"></i></div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Web Development</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Custom full-stack web applications built with semantic HTML5, CSS3, JavaScript ES6+, and modern API architectures.</p>
+        </div>
+
+        <div class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="eye"></i></div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Computer Vision Solutions</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Real-time object detection, image processing, and visual surveillance analytics using Python, YOLO, and OpenCV.</p>
+        </div>
+
+        <div class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="terminal"></i></div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Programming Solutions</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Optimized C/C++ algorithms, data structure implementations, bug fixes, and performance tuning.</p>
+        </div>
+
+        <div class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="layout"></i></div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Portfolio Development</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Crafting award-winning, 60fps animated developer portfolios with 3D glassmorphism and custom particle systems.</p>
+        </div>
+
+        <div class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="cpu"></i></div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Software Architecture</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Clean, scalable software modularization, database modeling, and version-controlled codebase setup.</p>
+        </div>
+
+        <div class="glass-card service-card reveal">
+          <div class="service-icon"><i data-lucide="message-square"></i></div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Technical Consultation</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Strategic guidance for computer science students, project architecture planning, and tech stack selection.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <i data-lucide="trophy"></i>
+          <span>Track Record</span>
+        </div>
+        <h2 class="section-title">Key Achievements</h2>
+        <p class="section-subtitle">Measurable milestones in my engineering journey so far.</p>
+      </div>
+
+      <div class="achievements-grid">
+        <div class="glass-card achievement-card reveal">
+          <div class="counter-value" data-target="18" data-suffix="+">0</div>
+          <div style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Projects Built</div>
+        </div>
+
+        <div class="glass-card achievement-card reveal">
+          <div class="counter-value" data-target="1150" data-suffix="+">0</div>
+          <div style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Coding Hours</div>
+        </div>
+
+        <div class="glass-card achievement-card reveal">
+          <div class="counter-value" data-target="15" data-suffix="+">0</div>
+          <div style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Technologies</div>
+        </div>
+
+        <div class="glass-card achievement-card reveal">
+          <div class="counter-value" data-target="10" data-suffix="+">0</div>
+          <div style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Certificates & Badges</div>
+        </div>
+
+        <div class="glass-card achievement-card reveal">
+          <div class="counter-value" data-target="400" data-suffix="+">0</div>
+          <div style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">GitHub Contributions</div>
+        </div>
+
+        <div class="glass-card achievement-card reveal">
+          <div class="counter-value" data-target="150" data-suffix="+">0</div>
+          <div style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Learning Streak (Days)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <i data-lucide="award"></i>
+          <span>Verified Credentials</span>
+        </div>
+        <h2 class="section-title">Certifications & Honors</h2>
+        <p class="section-subtitle">Professional domain certifications in programming, web development, and AI.</p>
+      </div>
+
+      <div class="cert-grid">
+        <div class="glass-card cert-card reveal" onclick="window.openModal('<h3>Computer Vision & OpenCV Masterclass</h3><p>Verified certification in real-time object detection using Python and YOLOv8.</p>')">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <i data-lucide="award" style="font-size: 2rem; color: var(--primary);"></i>
+            <div>
+              <h3 style="font-size: 1.1rem;">Computer Vision Masterclass</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Issued by DeepLearning.AI Specialization</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card cert-card reveal" onclick="window.openModal('<h3>Advanced C++ Programming & Data Structures</h3><p>Mastery of memory management, OOP principles, and algorithmic optimization.</p>')">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <i data-lucide="award" style="font-size: 2rem; color: var(--secondary);"></i>
+            <div>
+              <h3 style="font-size: 1.1rem;">Advanced C++ & Algorithms</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Competitive Programming Certification</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card cert-card reveal" onclick="window.openModal('<h3>Full-Stack Web Development</h3><p>Comprehensive training in HTML5, CSS3, JavaScript ES6+, responsive layouts, and REST APIs.</p>')">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <i data-lucide="award" style="font-size: 2rem; color: var(--accent);"></i>
+            <div>
+              <h3 style="font-size: 1.1rem;">Full-Stack Web Architecture</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Web Engineering Academy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <i data-lucide="message-square"></i>
+          <span>Recommendations</span>
+        </div>
+        <h2 class="section-title">What People Say</h2>
+        <p class="section-subtitle">Feedback from professors, teammates, and project collaborators.</p>
+      </div>
+
+      <div class="testimonials-slider glass-card reveal">
+        <div class="testimonial-track">
+          <div class="testimonial-item">
+            <p style="font-style: italic; font-size: 1.1rem; color: var(--text-main); margin-bottom: 1.5rem;">
+              "Sajidul demonstrates remarkable dedication as a Software Engineering student at DIU. His problem-solving abilities in C++ and enthusiasm for Computer Vision set him apart in the department."
+            </p>
+            <h4 style="color: var(--primary);">DIU Academic Mentor</h4>
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Daffodil International University</span>
+          </div>
+
+          <div class="testimonial-item">
+            <p style="font-style: italic; font-size: 1.1rem; color: var(--text-main); margin-bottom: 1.5rem;">
+              "Sajidul delivered an exceptional website UI for our project team with glassmorphism aesthetics and fast performance. Working with him was seamless."
+            </p>
+            <h4 style="color: var(--accent);">Project Team Lead</h4>
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Software Engineering Collaboration</span>
+          </div>
+        </div>
+
+        <div class="testimonial-dots" style="display: flex; justify-content: center; gap: 0.5rem; margin-top: 1.5rem;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog / Articles Section -->
+  <section id="blog" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <i data-lucide="book-open"></i>
+          <span>Insights & Articles</span>
+        </div>
+        <h2 class="section-title">Latest Articles</h2>
+        <p class="section-subtitle">Articles and insights on software development, digital marketing, and graphics design.</p>
+      </div>
+
+      <div class="projects-grid">
+        <div class="glass-card reveal">
+          <span class="tag">Digital Marketing</span>
+          <h3 style="font-size: 1.25rem; margin: 0.75rem 0 0.5rem 0;">Digital Marketing Strategies & Brand Growth</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem;">Exploring modern digital marketing techniques, content strategy, SEO fundamentals, and audience engagement.</p>
+          <a href="#" onclick="event.preventDefault(); window.openModal('<h3>Digital Marketing Strategies</h3><p>Insights into building digital presence, targeted campaigns, social media analytics, and online brand growth strategies.</p>')" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+            <span>Read Article</span> <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="glass-card reveal">
+          <span class="tag">Graphics Design</span>
+          <h3 style="font-size: 1.25rem; margin: 0.75rem 0 0.5rem 0;">Visual Design & Graphic Branding Essentials</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem;">Creative workflows using Photoshop & Illustrator to build compelling visual graphics and brand assets.</p>
+          <a href="#" onclick="event.preventDefault(); window.openModal('<h3>Graphics Design Essentials</h3><p>Mastering visual balance, typography, color theory, and logo & graphic asset creation using Adobe Photoshop and Illustrator.</p>')" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+            <span>Read Article</span> <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="glass-card reveal">
+          <span class="tag">Software Development</span>
+          <h3 style="font-size: 1.25rem; margin: 0.75rem 0 0.5rem 0;">Building Resilient & Modern Software Systems</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem;">Practical guidelines on software engineering, clean code structures, and full-stack web application logic.</p>
+          <a href="#" onclick="event.preventDefault(); window.openModal('<h3>Software System Engineering</h3><p>A practical guide on modular code organization, algorithm optimization, and responsive web interface development.</p>')" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+            <span>Read Article</span> <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <i data-lucide="mail"></i>
+          <span>Get In Touch</span>
+        </div>
+        <h2 class="section-title">Let's Build Something Great Together</h2>
+        <p class="section-subtitle">Have a project in mind, an inquiry, or looking to hire a Software Engineering student? Drop me a message.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="glass-card reveal-left">
+          <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--primary);">Contact Information</h3>
+
+          <div class="contact-info-item">
+            <div class="contact-icon" style="color: #25D366; background: rgba(37, 211, 102, 0.12); border-color: rgba(37, 211, 102, 0.3);">
+              <i data-lucide="phone"></i>
+            </div>
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">WhatsApp & Phone</div>
+              <a href="https://wa.me/8801707205885" target="_blank" rel="noopener noreferrer" style="font-weight: 600; color: #25D366; display: inline-flex; align-items: center; gap: 0.4rem;">
+                01707205885
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon"><i data-lucide="mail"></i></div>
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Email Address</div>
+              <a href="mailto:sajidvaiya909@gmail.com" style="font-weight: 600; color: var(--primary);">sajidvaiya909@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Location</div>
+              <div style="font-weight: 600;">Uttara, Dhaka</div>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon"><i data-lucide="graduation-cap"></i></div>
+            <div>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Institution</div>
+              <div style="font-weight: 600;">Daffodil International University</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 2rem;">
+            <h4 style="font-size: 1rem; margin-bottom: 1rem;">Connect via Social Media</h4>
+            <div class="social-links">
+              <a href="https://www.facebook.com/share/1EMDYJfvE7/" target="_blank" rel="noopener noreferrer" class="icon-btn facebook-btn" title="Facebook - Sajidul">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+              <a href="https://wa.me/8801707205885" target="_blank" rel="noopener noreferrer" class="icon-btn whatsapp-btn" title="WhatsApp - 01707205885">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1"/></svg>
+              </a>
+              <a href="https://www.instagram.com/__xajid__?igsh=ZXF1MXVjZXdlcTg=" target="_blank" rel="noopener noreferrer" class="icon-btn instagram-btn" title="Instagram - __xajid__">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+              <a href="mailto:sajidvaiya909@gmail.com" class="icon-btn mail-btn" title="Email Sajidul">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card reveal-right">
+          <form id="contact-form">
+            <div class="form-group">
+              <label class="form-label">Your Name</label>
+              <input type="text" name="name" class="form-input" placeholder="e.g. Alex Vance" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" name="email" class="form-input" placeholder="e.g. alex@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Subject</label>
+              <input type="text" name="subject" class="form-input" placeholder="Project Inquiry / Job Opportunity" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Your Message</label>
+              <textarea name="message" class="form-input" placeholder="Describe your software project or inquiry..." required></textarea>
+            </div>
+
+            <!-- Direct Quick Message Buttons -->
+            <div style="display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1rem;">
+              <a href="https://wa.me/8801707205885" target="_blank" rel="noopener noreferrer" id="whatsapp-send-btn" class="btn magnetic-btn" style="width: 100%; background: #25D366; color: #000; font-weight: 700; border: none; box-shadow: 0 0 15px rgba(37, 211, 102, 0.4); text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.75rem 1rem;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1"/></svg>
+                <span>Send Message on WhatsApp</span>
+              </a>
+
+              <a href="https://www.facebook.com/share/1EMDYJfvE7/" target="_blank" rel="noopener noreferrer" class="btn magnetic-btn" style="width: 100%; background: #1877F2; color: #fff; font-weight: 700; border: none; box-shadow: 0 0 15px rgba(24, 119, 242, 0.4); text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.75rem 1rem;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                <span>Message on Facebook</span>
+              </a>
+
+              <a href="https://www.instagram.com/__xajid__?igsh=ZXF1MXVjZXdlcTg=" target="_blank" rel="noopener noreferrer" class="btn magnetic-btn" style="width: 100%; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: #fff; font-weight: 700; border: none; box-shadow: 0 0 15px rgba(220, 39, 67, 0.4); text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.75rem 1rem;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                <span>Message on Instagram</span>
+              </a>
+            </div>
+
+            <button type="submit" class="btn btn-primary magnetic-btn" style="width: 100%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              <span>Send via Email Form</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <a href="#" class="nav-logo" style="margin-bottom: 0.5rem; display: inline-flex;">
+          <span style="font-weight: 700; font-size: 1.2rem; color: var(--text-main);">Sajidul Islam</span>
+        </a>
+        <p style="color: var(--text-muted); font-size: 0.85rem;">© 2026 Md. Sajidul Islam. All Rights Reserved. Built with HTML5, CSS3 & Vanilla JavaScript.</p>
+      </div>
+
+      <div class="social-links">
+        <a href="https://www.facebook.com/share/1EMDYJfvE7/" target="_blank" rel="noopener noreferrer" class="icon-btn facebook-btn" title="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://wa.me/8801707205885" target="_blank" rel="noopener noreferrer" class="icon-btn whatsapp-btn" title="WhatsApp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1"/></svg>
+        </a>
+        <a href="https://www.instagram.com/__xajid__?igsh=ZXF1MXVjZXdlcTg=" target="_blank" rel="noopener noreferrer" class="icon-btn instagram-btn" title="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+        </a>
+        <a href="mailto:sajidvaiya909@gmail.com" class="icon-btn mail-btn" title="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="https://wa.me/8801707205885" target="_blank" rel="noopener noreferrer" id="whatsapp-float-btn" class="icon-btn magnetic-btn" style="position: fixed; bottom: 5.5rem; right: 2rem; z-index: 100; width: 48px; height: 48px; background: #25D366; color: #000; border: none; box-shadow: 0 0 20px rgba(37, 211, 102, 0.5); text-decoration: none;" title="Chat with Sajidul on WhatsApp">
+    <i data-lucide="message-circle" style="width: 22px; height: 22px;"></i>
+  </a>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="icon-btn magnetic-btn" style="position: fixed; bottom: 2rem; right: 2rem; z-index: 100; opacity: 0; pointer-events: none; width: 48px; height: 48px; background: var(--primary); color: #000; border: none; box-shadow: 0 0 20px var(--primary-glow);">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- Global Modal Overlay -->
+  <div id="modal-overlay" class="modal-overlay">
+    <div class="glass-card modal-container">
+      <button id="modal-close" class="modal-close"><i data-lucide="x"></i></button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Entry Script (ES Module) -->
+  <script type="module" src="/js/main.js"></script>
+
+  <!-- Render Lucide Icons -->
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
